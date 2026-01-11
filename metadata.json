@@ -1,0 +1,7 @@
+{
+  "name": "RHIVE Commercial Quote System",
+  "description": "A professional, high-fidelity commercial roofing quote template for RHIVE Construction, following the 'Tech-Noir' design system guide for formal reports.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
